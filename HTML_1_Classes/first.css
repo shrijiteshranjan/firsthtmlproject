@@ -1,0 +1,41 @@
+table, th, td { border:1px solid black;
+}
+span{
+    color: rgb(26, 118, 118);
+
+}
+ul li {
+    color: rgb(5, 76, 117);
+}
+
+ol li {
+    text-overflow: clip;
+    text-shadow: 0cap;
+}
+
+.italic{
+    font-style: italic;
+    color: red;
+}
+/* span a{. Descendent Selector
+    color: rgb(13, 40, 40);
+    padding: 10px;
+    text-decoration: none;
+} */
+
+/* Child Selector */
+span > a {
+    color: brown;   
+    padding: 10px;
+    text-decoration: none;
+}
+
+/* Adjacent Selector */
+h6 + span {
+    background-color: red;
+}
+
+/* General Sibling */
+h6 ~ a {
+    background-color: blue;
+}
